@@ -8,3 +8,11 @@ export function displayVerse (data) {
             <small>${data.text}</small>
         </div>`
 }
+
+export function showError (message) {
+    resultContainer.innerHTML = `<div>${message}</div>`
+}
+
+export function loadingSpinner (isLoading){
+    loadingSpinner.style.display = isLoading ? "block" : "none"
+}
